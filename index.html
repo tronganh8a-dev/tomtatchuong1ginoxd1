@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Chương 1: Những điều quan trọng tại công trường ở Nhật Bản | GINO 1 建設</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f2044;
+  --blue:#1a4a8a;
+  --sky:#2d7dd2;
+  --accent:#f0a500;
+  --green:#1a8a4a;
+  --red:#c0392b;
+  --bg:#f0f4fa;
+  --card:#ffffff;
+  --border:#dde5f0;
+  --text:#1a2035;
+  --sub:#5a6a8a;
+  --jp-bg:#fff8f0;
+  --viet-bg:#f0f8ff;
+  --roma-color:#7a5c3d;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Noto Sans','Noto Sans JP',sans-serif;
+  background:var(--bg);color:var(--text);
+  line-height:1.7;min-height:100vh;
+}
+
+/* ===== HEADER ===== */
+.header{
+  background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 60%,var(--sky) 100%);
+  color:#fff;padding:32px 20px;text-align:center;
+  position:relative;overflow:hidden;
+  box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+.header::before{
+  content:'';position:absolute;top:-50px;right:-50px;
+  width:220px;height:220px;border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.header::after{
+  content:'';position:absolute;bottom:-40px;left:-40px;
+  width:160px;height:160px;border-radius:50%;
+  background:rgba(255,255,255,.06);
+}
+.header-content{position:relative;z-index:1}
+.logo{font-size:13px;opacity:.85;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.logo strong{color:var(--accent);font-weight:700}
+.header h1{
+  font-family:'Noto Serif JP',serif;
+  font-size:26px;font-weight:700;line-height:1.4;
+  margin-bottom:6px;text-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+.header h1 .jp{display:block;font-size:20px;margin-top:4px;opacity:.95}
+.header-desc{font-size:14px;opacity:.9;margin-top:12px;line-height:1.6}
+.chapter-badge{
+  display:inline-block;background:var(--accent);
+  color:#000;padding:6px 16px;border-radius:20px;
+  font-size:12px;font-weight:700;margin-top:12px;
+  box-shadow:0 2px 10px rgba(240,165,0,.4);
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-bar{
+  position:sticky;top:0;z-index:100;
+  background:#fff;border-bottom:2px solid var(--border);
+  padding:12px 20px;box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+.progress-info{
+  display:flex;align-items:center;gap:16px;
+  flex-wrap:wrap;font-size:13px;margin-bottom:8px;
+}
+.prog-item{display:flex;align-items:center;gap:6px}
+.prog-dot{width:10px;height:10px;border-radius:50%;background:var(--sky)}
+.prog-val{font-weight:700;font-size:15px;color:var(--navy)}
+.prog-label{color:var(--sub)}
+.progress-track{
+  height:6px;background:var(--border);
+  border-radius:4px;overflow:hidden;
+}
+.progress-fill{
+  height:100%;background:linear-gradient(90deg,var(--sky),var(--accent));
+  border-radius:4px;transition:width .4s ease;width:0%;
+}
+
+/* ===== CONTAINER ===== */
+.container{max-width:900px;margin:0 auto;padding:24px 16px 60px}
+
+/* ===== SECTION HEADER ===== */
+.section-header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;padding:14px 20px;border-radius:12px;
+  margin:32px 0 20px;box-shadow:0 4px 12px rgba(15,32,68,.2);
+}
+.section-header h2{
+  font-size:18px;font-weight:700;
+  display:flex;align-items:center;gap:10px;
+}
+.section-header .num{
+  background:var(--accent);color:#000;
+  padding:4px 12px;border-radius:12px;
+  font-size:14px;font-weight:700;
+}
+
+/* ===== CONTENT CARD ===== */
+.content-card{
+  background:var(--card);border:1.5px solid var(--border);
+  border-radius:12px;padding:20px 24px;margin-bottom:16px;
+  box-shadow:0 2px 8px rgba(0,0,0,.04);
+}
+.subsection-title{
+  font-size:16px;font-weight:700;color:var(--navy);
+  margin-bottom:16px;padding-bottom:10px;
+  border-bottom:2px solid var(--border);
+  display:flex;align-items:center;gap:8px;
+}
+.subsection-title .icon{font-size:20px}
+
+/* ===== BILINGUAL TEXT ===== */
+.bili-block{margin-bottom:20px}
+.bili-jp{
+  background:var(--jp-bg);
+  border-left:4px solid var(--accent);
+  padding:14px 18px;border-radius:8px;
+  margin-bottom:8px;
+}
+.bili-jp-text{
+  font-size:15px;font-weight:500;
+  line-height:1.9;color:var(--text);
+  font-family:'Noto Sans JP',sans-serif;
+}
+.bili-roma{
+  font-size:12px;color:var(--roma-color);
+  margin-top:6px;font-style:italic;
+  line-height:1.6;
+}
+.bili-viet{
+  background:var(--viet-bg);
+  border-left:4px solid var(--sky);
+  padding:14px 18px;border-radius:8px;
+}
+.bili-viet-text{
+  font-size:14px;line-height:1.8;
+  color:#0d3b66;
+}
+
+/* ===== IMAGE ===== */
+.img-container{
+  text-align:center;margin:24px 0;
+}
+.img-container img{
+  max-width:100%;height:auto;
+  border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.12);
+}
+.img-caption{
+  font-size:12px;color:var(--sub);
+  margin-top:8px;font-style:italic;
+}
+
+/* ===== LIST ===== */
+.custom-list{
+  list-style:none;padding:0;
+}
+.custom-list li{
+  padding:10px 16px;margin-bottom:8px;
+  background:#fafbfd;border-left:3px solid var(--sky);
+  border-radius:6px;font-size:14px;
+}
+.custom-list li strong{color:var(--navy);font-weight:600}
+
+/* ===== NOTE BOX ===== */
+.note-box{
+  background:linear-gradient(135deg,#fff8e1,#fff3cd);
+  border-left:4px solid var(--accent);
+  padding:16px 20px;border-radius:8px;
+  margin:20px 0;
+}
+.note-box .note-title{
+  font-weight:700;color:var(--navy);
+  margin-bottom:8px;font-size:14px;
+  display:flex;align-items:center;gap:6px;
+}
+.note-box .note-content{
+  font-size:13px;line-height:1.7;
+  color:#5a4a00;
+}
+
+/* ===== QUIZ SECTION ===== */
+.quiz-section{
+  background:#fff;border:2px solid var(--sky);
+  border-radius:12px;padding:20px;margin:32px 0;
+}
+.quiz-header{
+  background:linear-gradient(135deg,var(--sky),var(--blue));
+  color:#fff;padding:12px 18px;border-radius:8px;
+  margin-bottom:20px;text-align:center;
+}
+.quiz-header h3{
+  font-size:17px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+}
+.q-card{
+  background:#fafbfd;border:1.5px solid var(--border);
+  border-radius:10px;padding:16px;margin-bottom:16px;
+  transition:all .2s;
+}
+.q-card.answered{border-color:var(--sky)}
+.q-card.answered.correct{border-left:4px solid var(--green)}
+.q-card.answered.wrong{border-left:4px solid var(--red)}
+.q-num{
+  display:inline-block;background:var(--navy);
+  color:#fff;padding:4px 12px;border-radius:12px;
+  font-size:12px;font-weight:700;margin-bottom:10px;
+}
+.q-text{
+  font-size:14px;font-weight:500;
+  line-height:1.8;margin-bottom:12px;
+  color:var(--text);
+}
+.q-text .jp{
+  font-family:'Noto Sans JP',sans-serif;
+  display:block;margin-bottom:4px;
+}
+.q-text .roma{
+  font-size:12px;color:var(--roma-color);
+  font-style:italic;display:block;margin-bottom:4px;
+}
+.q-text .viet{color:var(--blue)}
+.opts{list-style:none;display:flex;flex-direction:column;gap:8px}
+.opt{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 14px;border-radius:8px;
+  border:1.5px solid var(--border);background:#fff;
+  cursor:pointer;font-size:13px;
+  transition:all .15s;user-select:none;
+  line-height:1.5;
+}
+.opt > span:nth-child(2){flex:1}
+.opt:hover{border-color:var(--sky);background:#eef4fb}
+.opt.selected{border-color:var(--sky);background:#deedfb}
+.opt.correct{
+  border-color:var(--green);background:#e6f7ed;
+  color:#145a30;cursor:default;
+}
+.opt.wrong{
+  border-color:var(--red);background:#fdecea;
+  color:#7b1a13;cursor:default;
+}
+.opt.disabled{cursor:default;opacity:.6}
+.opt-key{
+  min-width:26px;height:26px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;
+  background:var(--border);color:var(--sub);
+  transition:all .15s;flex-shrink:0;
+}
+.opt.selected .opt-key{background:var(--sky);color:#fff}
+.opt.correct .opt-key{background:var(--green);color:#fff}
+.opt.wrong .opt-key{background:var(--red);color:#fff}
+.opt-icon{margin-left:auto;font-size:18px;flex-shrink:0}
+.check-btn{
+  margin-top:12px;padding:9px 24px;
+  border-radius:8px;border:none;
+  background:linear-gradient(135deg,var(--sky),var(--blue));
+  color:#fff;font-size:13px;font-weight:700;
+  cursor:pointer;transition:all .2s;
+  font-family:inherit;
+  box-shadow:0 2px 8px rgba(45,125,210,.3);
+}
+.check-btn:hover:not(:disabled){
+  transform:translateY(-1px);
+  box-shadow:0 4px 12px rgba(45,125,210,.4);
+}
+.check-btn:disabled{
+  opacity:.4;cursor:not-allowed;
+  transform:none;box-shadow:none;
+}
+.explanation{
+  display:none;margin-top:12px;
+  border-radius:8px;overflow:hidden;
+}
+.explanation.show{display:block}
+.exp-header{
+  background:linear-gradient(135deg,#fff8e1,#fff3cd);
+  border-left:4px solid var(--accent);
+  padding:10px 16px;
+  display:flex;align-items:center;gap:8px;
+}
+.exp-correct{
+  background:var(--green);color:#fff;
+  padding:3px 10px;border-radius:12px;
+  font-size:12px;font-weight:700;
+}
+.exp-body{
+  background:#fffef5;border:1px solid #ffe082;
+  border-top:none;padding:12px 16px;
+  font-size:13px;line-height:1.8;color:#3a2a00;
+}
+
+/* ===== SCORE SUMMARY ===== */
+.score-summary{
+  background:var(--card);border:2px solid var(--accent);
+  border-radius:12px;padding:24px;
+  text-align:center;margin:24px 0;
+  display:none;
+}
+.score-summary.show{display:block}
+.score-number{
+  font-size:48px;font-weight:700;
+  color:var(--navy);line-height:1;
+  margin:12px 0 8px;
+}
+.score-number span{
+  font-size:20px;color:var(--sub);
+}
+.score-msg{
+  font-size:15px;color:var(--blue);
+  font-weight:700;margin-bottom:16px;
+}
+.score-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:12px;margin-top:16px;
+}
+.score-item{
+  background:var(--bg);border-radius:10px;
+  padding:12px;
+}
+.score-val{
+  font-size:24px;font-weight:700;
+  margin-bottom:4px;
+}
+.score-item.correct .score-val{color:var(--green)}
+.score-item.wrong .score-val{color:var(--red)}
+.score-label{font-size:12px;color:var(--sub)}
+
+/* ===== FOOTER ===== */
+.footer{
+  background:var(--navy);color:#fff;
+  padding:24px 20px;text-align:center;
+  margin-top:40px;
+}
+.footer p{font-size:13px;opacity:.8}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+  .header h1{font-size:22px}
+  .header h1 .jp{font-size:18px}
+  .section-header h2{font-size:16px}
+  .content-card{padding:16px 18px}
+  .score-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-content">
+    <div class="logo">GINO 1 <strong>建設</strong> (けんせつ / Kensetsu)</div>
+    <h1>
+      Chương 1: Những điều quan trọng tại công trường ở Nhật Bản
+      <span class="jp">第１章 日本の現場で大切にしていること</span>
+      <span class="roma" style="font-size:14px;opacity:0.9;display:block;margin-top:4px">Dai 1 shou: Nihon no genba de taisetsu ni shite iru koto</span>
+    </h1>
+    <p class="header-desc">
+      Học lý thuyết song ngữ Nhật-Việt với phiên âm đầy đủ<br>
+      Luyện tập trắc nghiệm sau mỗi phần
+    </p>
+    <span class="chapter-badge">📚 Chương 1 / 4 Chương</span>
+  </div>
+</div>
+
+<!-- PROGRESS BAR -->
+<div class="progress-bar">
+  <div class="progress-info">
+    <div class="prog-item">
+      <span class="prog-dot"></span>
+      <span class="prog-label">Đã học / 学習済み (がくしゅうずみ / Gakushuu zumi):</span>
+      <span class="prog-val" id="progDone">0</span>
+      <span class="prog-label">/ <span id="progTotal">0</span> phần</span>
+    </div>
+  </div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progFill"></div>
+  </div>
+</div>
+
+<!-- CONTAINER -->
+<div class="container">
+
+  <!-- ========== 1.1 ========== -->
+  <div class="section-header" id="sec1-1">
+    <h2>
+      <span class="num">1.1</span> 
+      Làm việc theo nhóm / チームワーク (Chiimu waaku)
+    </h2>
+  </div>
+
+  <div class="content-card">
+    <div class="subsection-title">
+      <span class="icon">👥</span> 
+      <span>
+        Teamwork (Làm việc theo nhóm) / チームワーク (Chiimu waaku)
+      </span>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          建設工事では完成するまでは、たくさんの工程があります。
+        </div>
+        <div class="bili-roma">
+          Kensetsu kouji de wa kansei suru made wa, takusan no koutei ga arimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Trong một công trình xây dựng, có nhiều công đoạn cho tới khi hoàn thành.
+        </div>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          さまざまな職種の専門工事業者がゼネコンから仕事を請け負って工事を進め、次の工程につなげていきます。
+        </div>
+        <div class="bili-roma">
+          Samazama na shokushu no senmon kouji gyousha ga zenekon kara shigoto wo ukeotte kouji wo susume, tsugi no koutei ni tsunagete ikimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Các nhà thầu phụ thuộc nhiều ngành nghề khác nhau nhận thầu lại công việc từ tổng thầu, tiến hành thi công và kết nối với công đoạn tiếp theo.
+        </div>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          流れよく工事を進めるには、専門工事業者間のチームワークが大切です。
+        </div>
+        <div class="bili-roma">
+          Nagare yoku kouji wo susumeru ni wa, senmon kouji gyousha kan no chiimu waaku ga taisetsu desu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Để các công đoạn thi công tiến triển suôn sẻ, làm việc theo nhóm giữa các nhà thầu phụ là rất quan trọng.
+        </div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <div class="note-title">💡 Ghi nhớ từ vựng quan trọng</div>
+      <div class="note-content">
+        <ul class="custom-list">
+          <li><strong>建設工事 (けんせつこうじ / kensetsu kouji)</strong> - Công trình xây dựng</li>
+          <li><strong>工程 (こうてい / koutei)</strong> - Công đoạn, quy trình</li>
+          <li><strong>職種 (しょくしゅ / shokushu)</strong> - Nghề, loại công việc</li>
+          <li><strong>専門工事業者 (せんもんこうじぎょうしゃ / senmon kouji gyousha)</strong> - Nhà thầu phụ chuyên môn</li>
+          <li><strong>チームワーク (chiimu waaku)</strong> - Làm việc theo nhóm</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ 1.1 -->
+  <div class="quiz-section" id="quiz1-1">
+    <div class="quiz-header">
+      <h3>📝 Luyện tập 1.1 - Làm việc theo nhóm / 練習問題 (れんしゅうもんだい / Renshuu mondai)</h3>
+    </div>
+
+    <div class="q-card" id="q1">
+      <span class="q-num">Câu 1 / 第1問 (だい1もん / Dai 1 mon)</span>
+      <div class="q-text">
+        <span class="jp">建設現場で大切なことは何ですか。</span>
+        <span class="roma">Kensetsu genba de taisetsu na koto wa nan desu ka.</span>
+        <span class="viet">Điều gì quan trọng tại công trường xây dựng?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(1,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>一人で働くこと</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Hitori de hataraku koto</div>
+            <div style="font-size:12px;color:var(--blue)">Làm việc một mình</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(1,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>チームワーク</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Chiimu waaku</div>
+            <div style="font-size:12px;color:var(--blue)">Làm việc theo nhóm</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(1,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>速く働くこと</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Hayaku hataraku koto</div>
+            <div style="font-size:12px;color:var(--blue)">Làm việc nhanh</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn1" disabled onclick="checkAns(1)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp1"></div>
+    </div>
+
+    <div class="q-card" id="q2">
+      <span class="q-num">Câu 2 / 第2問 (だい2もん / Dai 2 mon)</span>
+      <div class="q-text">
+        <span class="jp">専門工事業者は誰から仕事を請け負いますか。</span>
+        <span class="roma">Senmon kouji gyousha wa dare kara shigoto wo ukeoimasu ka.</span>
+        <span class="viet">Nhà thầu phụ nhận thầu công việc từ ai?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(2,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>発注者</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Hacchuusha</div>
+            <div style="font-size:12px;color:var(--blue)">Người đặt hàng</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(2,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>ゼネコン</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Zenekon</div>
+            <div style="font-size:12px;color:var(--blue)">Tổng thầu</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(2,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>技能者</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Ginousha</div>
+            <div style="font-size:12px;color:var(--blue)">Thợ kỹ thuật</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn2" disabled onclick="checkAns(2)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp2"></div>
+    </div>
+  </div>
+
+  <!-- ========== 1.2 ========== -->
+  <div class="section-header" id="sec1-2">
+    <h2>
+      <span class="num">1.2</span> 
+      Hệ thống thi công / 施工体制 (せこうたいせい / Sekou taisei)
+    </h2>
+  </div>
+
+  <div class="content-card">
+    <div class="subsection-title">
+      <span class="icon">🏗️</span> 
+      <span>
+        Hệ thống thi công trong công trình xây dựng / 建設工事の施工体制 (けんせつこうじのせこうたいせい / Kensetsu kouji no sekou taisei)
+      </span>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          日本の建設工事の施工体制は、工事の規模によってさまざまなパターンがあります。
+        </div>
+        <div class="bili-roma">
+          Nihon no kensetsu kouji no sekou taisei wa, kouji no kibo ni yotte samazama na pataan ga arimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Tùy thuộc vào quy mô công trình, có nhiều mô hình hệ thống thi công trong công trình xây dựng tại Nhật Bản.
+        </div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <div class="note-title">🏢 Các vai trò trong hệ thống thi công</div>
+      <div class="note-content">
+        <ul class="custom-list">
+          <li><strong>① 発注者 (はっちゅうしゃ / hacchuusha)</strong> - Người đặt hàng</li>
+          <li><strong>② 監理者 (かんりしゃ / kanrisha)</strong> - Người giám sát</li>
+          <li><strong>③ 設計者 (せっけいしゃ / sekkeisha)</strong> - Người thiết kế</li>
+          <li><strong>④ ゼネコン (zenekon)</strong> - Tổng thầu (công ty quản lý toàn bộ công trình)</li>
+          <li><strong>⑤ 現場監督 (げんばかんとく / genba kantoku)</strong> - Người giám sát thi công</li>
+          <li><strong>⑥ 専門工事業者 (せんもんこうじぎょうしゃ)</strong> - Nhà thầu phụ chuyên môn</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          工事は、現場監督と打ち合わせをしながら職長が技能者に指示を出します。
+        </div>
+        <div class="bili-roma">
+          Kouji wa, genba kantoku to uchiawase wo shinagara shokuchou ga ginousha ni shiji wo dashimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Trong quá trình thi công, đội trưởng thi công thảo luận với người giám sát thi công và đưa ra chỉ thị cho thợ kỹ thuật.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ 1.2 -->
+  <div class="quiz-section" id="quiz1-2">
+    <div class="quiz-header">
+      <h3>📝 Luyện tập 1.2 - Hệ thống thi công / 練習問題 (れんしゅうもんだい / Renshuu mondai)</h3>
+    </div>
+
+    <div class="q-card" id="q3">
+      <span class="q-num">Câu 3 / 第3問 (だい3もん / Dai 3 mon)</span>
+      <div class="q-text">
+        <span class="jp">「ゼネコン」とは何ですか。</span>
+        <span class="roma">"Zenekon" to wa nan desu ka.</span>
+        <span class="viet">"Zenekon" (ゼネコン) là gì?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(3,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>専門工事業者</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Senmon kouji gyousha</div>
+            <div style="font-size:12px;color:var(--blue)">Nhà thầu phụ</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(3,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>工事全体をまとめる会社</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kouji zentai wo matomeru kaisha</div>
+            <div style="font-size:12px;color:var(--blue)">Công ty quản lý toàn bộ công trình - Tổng thầu</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(3,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>発注者</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Hacchuusha</div>
+            <div style="font-size:12px;color:var(--blue)">Người đặt hàng</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn3" disabled onclick="checkAns(3)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp3"></div>
+    </div>
+
+    <div class="q-card" id="q4">
+      <span class="q-num">Câu 4 / 第4問 (だい4もん / Dai 4 mon)</span>
+      <div class="q-text">
+        <span class="jp">現場監督の役割は何ですか。</span>
+        <span class="roma">Genba kantoku no yakuwari wa nan desu ka.</span>
+        <span class="viet">Vai trò của người giám sát thi công là gì?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(4,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>工事現場を監督し、指揮をとる</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kouji genba wo kantoku shi, shiki wo toru</div>
+            <div style="font-size:12px;color:var(--blue)">Giám sát và chỉ huy công trường thi công</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(4,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>設計図書を作成する</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Sekkei tosho wo sakusei suru</div>
+            <div style="font-size:12px;color:var(--blue)">Lập bản vẽ thiết kế</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(4,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>工事を発注する</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kouji wo hacchuu suru</div>
+            <div style="font-size:12px;color:var(--blue)">Đặt hàng công trình</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn4" disabled onclick="checkAns(4)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp4"></div>
+    </div>
+  </div>
+
+  <!-- ========== 1.3 ========== -->
+  <div class="section-header" id="sec1-3">
+    <h2>
+      <span class="num">1.3</span> 
+      Hệ thống nâng cao kỹ năng xây dựng / 建設キャリアアップシステム (けんせつキャリアアップシステム / Kensetsu kyaria appu shisutemu)
+    </h2>
+  </div>
+
+  <div class="content-card">
+    <div class="subsection-title">
+      <span class="icon">📊</span> 
+      <span>
+        Hệ thống CCUS (Construction Career Up System) / 建設キャリアアップシステム (Kensetsu kyaria appu shisutemu)
+      </span>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          日本では「建設キャリアアップシステム」が用意されています。
+        </div>
+        <div class="bili-roma">
+          Nihon de wa "kensetsu kyaria appu shisutemu" ga youi sarete imasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Ở Nhật Bản, "Hệ thống nâng cao kỹ năng xây dựng" đã được xây dựng.
+        </div>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          技能者一人ひとりの就業実績や資格を登録し、技能の公正な評価、工事の品質向上、現場作業の効率化などにつなげるシステムです。
+        </div>
+        <div class="bili-roma">
+          Ginousha hitori hitori no shuugyou jisseki ya shikaku wo touroku shi, ginou no kousei na hyouka, kouji no hinshitsu koujou, genba sagyou no kouritsu ka nado ni tsunageru shisutemu desu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Đây là hệ thống đăng ký kết quả công việc thực tế và bằng cấp của từng thợ kỹ thuật, từ đó đánh giá kỹ năng một cách công bằng, nâng cao chất lượng xây dựng và làm cho công việc tại công trường trở nên hiệu quả.
+        </div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <div class="note-title">🎯 4 Cấp độ kỹ năng / 4つのレベル (よっつのレベル / Yottsu no reberu)</div>
+      <div class="note-content">
+        <ul class="custom-list">
+          <li><strong>レベル1 (Reberu 1) - ホワイト (Trắng)</strong> - Thợ kỹ thuật sơ cấp / 初級技能者 (しょきゅうぎのうしゃ / Shokyuu ginousha)</li>
+          <li><strong>レベル2 (Reberu 2) - ブルー (Xanh)</strong> - Thợ kỹ thuật trung cấp / 中堅技能者 (ちゅうけんぎのうしゃ / Chuuken ginousha) - Cần 645 ngày (3 năm) làm việc</li>
+          <li><strong>レベル3 (Reberu 3) - シルバー (Bạc)</strong> - Thợ kỹ thuật có thể làm đội trưởng / 職長として現場に従事できる技能者 (しょくちょうとしてげんばにじゅうじできるぎのうしゃ / Shokuchou to shite genba ni juuji dekiru ginousha)</li>
+          <li><strong>レベル4 (Reberu 4) - ゴールド (Vàng)</strong> - Thợ kỹ thuật có khả năng quản lý cao / 高いマネジメント能力を有する技能者 (たかいマネジメントのうりょくをゆうするぎのうしゃ / Takai manejimento nouryoku wo yuusuru ginousha)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          評価の対象は、①経験（就業日数）、②知識・技能（保有資格）、③マネジメント能力（登録基幹技能者講習・職長経験）の3つです。
+        </div>
+        <div class="bili-roma">
+          Hyouka no taishou wa, ① keiken (shuugyou nissuu), ② chishiki ginou (hoyuu shikaku), ③ manejimento nouryoku (touroku kikan ginousha koushu shokuchou keiken) no mittsu desu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Thợ kỹ thuật được đánh giá dựa trên 3 tiêu chí: ① Kinh nghiệm (số ngày làm việc), ② Kiến thức và kỹ năng (có bằng cấp), ③ Khả năng quản lý (đào tạo thợ kỹ thuật chủ chốt, kinh nghiệm làm đội trưởng).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ 1.3 -->
+  <div class="quiz-section" id="quiz1-3">
+    <div class="quiz-header">
+      <h3>📝 Luyện tập 1.3 - Hệ thống CCUS / 練習問題 (れんしゅうもんだい / Renshuu mondai)</h3>
+    </div>
+
+    <div class="q-card" id="q5">
+      <span class="q-num">Câu 5 / 第5問 (だい5もん / Dai 5 mon)</span>
+      <div class="q-text">
+        <span class="jp">建設キャリアアップシステムのレベル2になるには、何日以上の就業日数が必要ですか。</span>
+        <span class="roma">Kensetsu kyaria appu shisutemu no reberu 2 ni naru ni wa, nan nichi ijou no shuugyou nissuu ga hitsuyou desu ka.</span>
+        <span class="viet">Để đạt Cấp độ 2 của Hệ thống nâng cao kỹ năng xây dựng, cần bao nhiêu ngày làm việc?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(5,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>365日 (1年)</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">365 nichi (1 nen)</div>
+            <div style="font-size:12px;color:var(--blue)">365 ngày (1 năm)</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(5,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>645日 (3年)</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">645 nichi (3 nen)</div>
+            <div style="font-size:12px;color:var(--blue)">645 ngày (3 năm)</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(5,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>1000日 (5年)</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">1000 nichi (5 nen)</div>
+            <div style="font-size:12px;color:var(--blue)">1000 ngày (5 năm)</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn5" disabled onclick="checkAns(5)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp5"></div>
+    </div>
+
+    <div class="q-card" id="q6">
+      <span class="q-num">Câu 6 / 第6問 (だい6もん / Dai 6 mon)</span>
+      <div class="q-text">
+        <span class="jp">建設キャリアアップシステムのレベル1のカードは何色ですか。</span>
+        <span class="roma">Kensetsu kyaria appu shisutemu no reberu 1 no kaado wa nani iro desu ka.</span>
+        <span class="viet">Thẻ Cấp độ 1 của Hệ thống nâng cao kỹ năng xây dựng có màu gì?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(6,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>白</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Shiro</div>
+            <div style="font-size:12px;color:var(--blue)">Trắng</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(6,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>青</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Ao</div>
+            <div style="font-size:12px;color:var(--blue)">Xanh</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(6,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>金</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kin</div>
+            <div style="font-size:12px;color:var(--blue)">Vàng</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn6" disabled onclick="checkAns(6)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp6"></div>
+    </div>
+  </div>
+
+  <!-- ========== 1.4 ========== -->
+  <div class="section-header" id="sec1-4">
+    <h2>
+      <span class="num">1.4</span> 
+      Chào hỏi / あいさつ (Aisatsu)
+    </h2>
+  </div>
+
+  <div class="content-card">
+    <div class="subsection-title">
+      <span class="icon">👋</span> 
+      <span>
+        Tầm quan trọng của việc chào hỏi / あいさつの大切さ (あいさつのたいせつさ / Aisatsu no taisetsusa)
+      </span>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          日本の建設現場で大切にしていることは、「建設現場での事故を防ぐこと」です。
+        </div>
+        <div class="bili-roma">
+          Nihon no kensetsu genba de taisetsu ni shite iru koto wa, "kensetsu genba de no jiko wo fusegu koto" desu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Điều quan trọng tại công trường ở Nhật Bản là "ngăn ngừa tai nạn tại công trường".
+        </div>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          この取り組みの最も基本的で大切なことがあいさつです。
+        </div>
+        <div class="bili-roma">
+          Kono torikumi no mottomo kihon teki de taisetsu na koto ga aisatsu desu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Điều cơ bản và quan trọng nhất của nỗ lực này là việc chào hỏi.
+        </div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <div class="note-title">💬 Các lời chào thường dùng</div>
+      <div class="note-content">
+        <ul class="custom-list">
+          <li><strong>おはようございます (Ohayou gozaimasu)</strong> - Chào buổi sáng</li>
+          <li><strong>おつかれさまです (Otsukare sama desu)</strong> - Bạn đã vất vả rồi</li>
+          <li><strong>ご安全に (Go anzen ni)</strong> - (Hôm nay cũng) An toàn nhé</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          異なる職種の作業員どうしがあいさつをすることで、一体感が生まれ、気持ちよく作業を進めることができます。
+        </div>
+        <div class="bili-roma">
+          Kotonaru shokushu no sagyouin doushi ga aisatsu wo suru koto de, ittaikan ga umare, kimochi yoku sagyou wo susumeru koto ga dekimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Việc các công nhân làm các loại công việc khác nhau chào hỏi nhau đem lại cảm giác đoàn kết và công việc có thể tiến hành với cảm giác thoải mái.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ 1.4 -->
+  <div class="quiz-section" id="quiz1-4">
+    <div class="quiz-header">
+      <h3>📝 Luyện tập 1.4 - Chào hỏi / 練習問題 (れんしゅうもんだい / Renshuu mondai)</h3>
+    </div>
+
+    <div class="q-card" id="q7">
+      <span class="q-num">Câu 7 / 第7問 (だい7もん / Dai 7 mon)</span>
+      <div class="q-text">
+        <span class="jp">建設現場であいさつが大切な理由は何ですか。</span>
+        <span class="roma">Kensetsu genba de aisatsu ga taisetsu na riyuu wa nan desu ka.</span>
+        <span class="viet">Tại sao chào hỏi quan trọng tại công trường xây dựng?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(7,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>一体感が生まれ、事故を防ぐため</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Ittaikan ga umare, jiko wo fusegu tame</div>
+            <div style="font-size:12px;color:var(--blue)">Tạo sự đoàn kết và ngăn ngừa tai nạn</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(7,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>早く仕事を終わらせるため</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Hayaku shigoto wo owaraseru tame</div>
+            <div style="font-size:12px;color:var(--blue)">Để kết thúc công việc sớm</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(7,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>上司に良い印象を与えるため</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Joushi ni yoi inshou wo ataeru tame</div>
+            <div style="font-size:12px;color:var(--blue)">Để tạo ấn tượng tốt với cấp trên</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn7" disabled onclick="checkAns(7)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp7"></div>
+    </div>
+  </div>
+
+  <!-- ========== 1.5 ========== -->
+  <div class="section-header" id="sec1-5">
+    <h2>
+      <span class="num">1.5</span> 
+      Tập trung buổi sáng / 朝礼 (ちょうれい / Chourei)
+    </h2>
+  </div>
+
+  <div class="content-card">
+    <div class="subsection-title">
+      <span class="icon">🌅</span> 
+      <span>
+        Buổi họp an toàn đầu ca / 安全朝礼 (あんぜんちょうれい / Anzen chourei)
+      </span>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          日本の建設現場では、すべての作業員が集まるミーティングが作業開始前に毎日行われます。これを「朝礼」といいます。
+        </div>
+        <div class="bili-roma">
+          Nihon no kensetsu genba de wa, subete no sagyouin ga atsumaru miitingu ga sagyou kaishi mae ni mainichi okonawaremasu. Kore wo "chourei" to iimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Tại công trường ở Nhật Bản, buổi họp tập trung toàn bộ công nhân được tổ chức hàng ngày trước khi bắt đầu làm việc. Đây được gọi là "tập trung buổi sáng" (朝礼 - Chourei).
+        </div>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          朝礼には、全体朝礼と職種ごとに行う朝礼の2つがあります。
+        </div>
+        <div class="bili-roma">
+          Chourei ni wa, zentai chourei to shokushu goto ni okonau chourei no futatsu ga arimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Có 2 loại tập trung buổi sáng: tập trung buổi sáng chung và tập trung buổi sáng thực hiện riêng cho từng loại công việc.
+        </div>
+      </div>
+    </div>
+
+    <div class="subsection-title" style="margin-top:24px">
+      <span class="icon">👥</span> 
+      <span>
+        1.5.1 Tập trung buổi sáng chung / 全体朝礼 (ぜんたいちょうれい / Zentai chourei)
+      </span>
+    </div>
+
+    <div class="note-box">
+      <div class="note-title">📋 Nội dung tập trung buổi sáng chung / 全体朝礼の内容 (ぜんたいちょうれいのないよう / Zentai chourei no naiyou)</div>
+      <div class="note-content">
+        <ul class="custom-list">
+          <li><strong>① 現場監督のあいさつ (げんばかんとくのあいさつ / Genba kantoku no aisatsu)</strong> - Lời chào của người giám sát thi công</li>
+          <li><strong>② ラジオ体操 (ラジオたいそう / Rajio taisou)</strong> - Tập thể dục theo đài</li>
+          <li><strong>③ 作業内容の確認 (さぎょうないようのかくにん / Sagyou naiyou no kakunin)</strong> - Xác nhận nội dung công việc</li>
+          <li><strong>④ 危険予知活動 (きけんよちかつどう / Kiken yochi katsudou) - KY活動 (KYかつどう / KY katsudou)</strong> - Hoạt động dự báo nguy hiểm</li>
+          <li><strong>⑤ 安全事項の確認 (あんぜんじこうのかくにん / Anzen jikou no kakunin)</strong> - Xác nhận các hạng mục an toàn</li>
+          <li><strong>⑥ あいさつをして作業開始 (あいさつをしてさぎょうかいし / Aisatsu wo shite sagyou kaishi)</strong> - Chào hỏi và bắt đầu làm việc</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          ラジオ体操は、体や頭を目覚めさせるためけがの予防になります。
+        </div>
+        <div class="bili-roma">
+          Rajio taisou wa, karada ya atama wo mezame saseru tame kega no yobou ni narimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Tập thể dục theo đài giúp đánh thức cơ thể và tâm trí, từ đó ngăn ngừa chấn thương.
+        </div>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          危険予知活動は、KY（Kiken Yochi）活動と言われ、その日の作業の中で事故が起こりそうな場面をイメージし、危険を察知し、事故を未然に防ぐために行います。
+        </div>
+        <div class="bili-roma">
+          Kiken yochi katsudou wa, KY (Kiken Yochi) katsudou to iware, sono hi no sagyou no naka de jiko ga okorisou na bamen wo imeeji shi, kiken wo satchi shi, jiko wo mizen ni fusegu tame ni okonaimasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Hoạt động dự báo nguy hiểm được gọi là hoạt động KY (Kiken Yochi), được thực hiện để ngăn ngừa trước tai nạn bằng cách tưởng tượng ra các tình huống có thể xảy ra tai nạn trong công việc của ngày hôm đó và nhận biết các mối nguy hiểm.
+        </div>
+      </div>
+    </div>
+
+    <div class="subsection-title" style="margin-top:24px">
+      <span class="icon">🔧</span> 
+      <span>
+        1.5.2 Tập trung buổi sáng riêng / 職種ごとの朝礼 (しょくしゅごとのちょうれい / Shokushu goto no chourei)
+      </span>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          全体朝礼の後は、職種ごとに朝礼が行われます。
+        </div>
+        <div class="bili-roma">
+          Zentai chourei no ato wa, shokushu goto ni chourei ga okonawaremasu.
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Sau tập trung buổi sáng chung, thực hiện tập trung buổi sáng riêng theo từng loại công việc.
+        </div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <div class="note-title">🎯 Nội dung tập trung buổi sáng riêng / 職種ごとの朝礼の内容 (しょくしゅごとのちょうれいのないよう / Shokushu goto no chourei no naiyou)</div>
+      <div class="note-content">
+        <ul class="custom-list">
+          <li><strong>① 安全唱和 (あんぜんしょうわ / Anzen shouwa) - タッチアンドコール (Tacchi ando kooru / Touch and Call)</strong> - Đồng thanh hô an toàn (chạm và hô)</li>
+          <li><strong>② 危険予知活動 (きけんよちかつどう / Kiken yochi katsudou) - KY活動 (KYかつどう / KY katsudou)</strong> - Hoạt động dự báo nguy hiểm riêng cho từng công việc</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bili-block">
+      <div class="bili-jp">
+        <div class="bili-jp-text">
+          安全唱和では、安全に関するスローガンを、全員で指さしながら、声に出して言います。例えば、「ゼロ災で行こう、ヨシ!!」
+        </div>
+        <div class="bili-roma">
+          Anzen shouwa de wa, anzen ni kansuru surougan wo, zen'in de yubisashi nagara, koe ni dashite iimasu. Tatoeba, "Zero sai de ikou, yoshi!!"
+        </div>
+      </div>
+      <div class="bili-viet">
+        <div class="bili-viet-text">
+          Trong đồng thanh hô an toàn, tất cả mọi người vừa chỉ tay vừa hô to khẩu hiệu an toàn. Ví dụ: "Nào, hãy làm việc mà không có tai nạn!!" (Zero sai de ikou, yoshi!!)
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ 1.5 -->
+  <div class="quiz-section" id="quiz1-5">
+    <div class="quiz-header">
+      <h3>📝 Luyện tập 1.5 - Tập trung buổi sáng / 練習問題 (れんしゅうもんだい / Renshuu mondai)</h3>
+    </div>
+
+    <div class="q-card" id="q8">
+      <span class="q-num">Câu 8 / 第8問 (だい8もん / Dai 8 mon)</span>
+      <div class="q-text">
+        <span class="jp">朝礼の一番の目的は何ですか。</span>
+        <span class="roma">Chourei no ichiban no mokuteki wa nan desu ka.</span>
+        <span class="viet">Mục đích chính của buổi tập trung buổi sáng là gì?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(8,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>事故を防ぐこと</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Jiko wo fusegu koto</div>
+            <div style="font-size:12px;color:var(--blue)">Ngăn ngừa tai nạn</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(8,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>早く仕事を始めること</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Hayaku shigoto wo hajimeru koto</div>
+            <div style="font-size:12px;color:var(--blue)">Bắt đầu công việc sớm</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(8,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>給料を計算すること</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kyuuryou wo keisan suru koto</div>
+            <div style="font-size:12px;color:var(--blue)">Tính lương</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn8" disabled onclick="checkAns(8)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp8"></div>
+    </div>
+
+    <div class="q-card" id="q9">
+      <span class="q-num">Câu 9 / 第9問 (だい9もん / Dai 9 mon)</span>
+      <div class="q-text">
+        <span class="jp">「KY活動」の「KY」は何の略ですか。</span>
+        <span class="roma">"KY katsudou" no "KY" wa nani no ryaku desu ka.</span>
+        <span class="viet">"KY" trong "hoạt động KY" là viết tắt của gì?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(9,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>危険予知</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kiken Yochi</div>
+            <div style="font-size:12px;color:var(--blue)">Dự báo nguy hiểm</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(9,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>休憩予定</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kyuukei Yotei</div>
+            <div style="font-size:12px;color:var(--blue)">Lịch nghỉ</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(9,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>給与計算</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Kyuuyo Keisan</div>
+            <div style="font-size:12px;color:var(--blue)">Tính lương</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn9" disabled onclick="checkAns(9)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp9"></div>
+    </div>
+
+    <div class="q-card" id="q10">
+      <span class="q-num">Câu 10 / 第10問 (だい10もん / Dai 10 mon)</span>
+      <div class="q-text">
+        <span class="jp">ラジオ体操の目的は何ですか。</span>
+        <span class="roma">Rajio taisou no mokuteki wa nan desu ka.</span>
+        <span class="viet">Mục đích của tập thể dục theo đài là gì?</span>
+      </div>
+      <ul class="opts">
+        <li class="opt" onclick="selectOpt(10,0)">
+          <span class="opt-key">A</span>
+          <span>
+            <div>体と頭を目覚めさせ、けがを予防する</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Karada to atama wo mezame sase, kega wo yobou suru</div>
+            <div style="font-size:12px;color:var(--blue)">Đánh thức cơ thể và tâm trí, ngăn ngừa chấn thương</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(10,1)">
+          <span class="opt-key">B</span>
+          <span>
+            <div>ダイエットのため</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Daietto no tame</div>
+            <div style="font-size:12px;color:var(--blue)">Để giảm cân</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+        <li class="opt" onclick="selectOpt(10,2)">
+          <span class="opt-key">C</span>
+          <span>
+            <div>音楽を楽しむため</div>
+            <div style="font-size:11px;color:var(--roma-color);font-style:italic">Ongaku wo tanoshimu tame</div>
+            <div style="font-size:12px;color:var(--blue)">Để thưởng thức âm nhạc</div>
+          </span>
+          <span class="opt-icon"></span>
+        </li>
+      </ul>
+      <button class="check-btn" id="btn10" disabled onclick="checkAns(10)">Kiểm tra đáp án / こたえを確認する (こたえをかくにんする / Kotae wo kakunin suru)</button>
+      <div class="explanation" id="exp10"></div>
+    </div>
+  </div>
+
+  <!-- ========== FINAL SCORE ========== -->
+  <div class="score-summary" id="finalScore">
+    <h3>🎉 Kết quả học tập Chương 1 / 第1章の学習結果 (だい1しょうのがくしゅうけっか / Dai 1 shou no gakushuu kekka)</h3>
+    <div class="score-number">
+      <span id="scoreVal">0</span><span>/10</span>
+    </div>
+    <p class="score-msg" id="scoreMsg"></p>
+    <div class="score-grid">
+      <div class="score-item correct">
+        <div class="score-val" id="correctVal">0</div>
+        <div class="score-label">Đúng / 正解 (せいかい / Seikai)</div>
+      </div>
+      <div class="score-item wrong">
+        <div class="score-val" id="wrongVal">0</div>
+        <div class="score-label">Sai / 不正解 (ふせいかい / Fuseikai)</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p>🎓 GINO 1 建設 (けんせつ / Kensetsu) - Chương trình học lý thuyết song ngữ Nhật-Việt</p>
+  <p style="margin-top:8px;font-size:12px">Chúc các bạn học tốt và thi đạt kết quả cao! / 頑張ってください！(がんばってください / Ganbatte kudasai!)</p>
+</div>
+
+<script>
+// ===== DATA =====
+const questions = {
+  1: {ans:1, exp:"Làm việc theo nhóm (チームワーク) là điều rất quan trọng tại công trường xây dựng ở Nhật Bản. Các nhà thầu phụ thuộc nhiều ngành nghề khác nhau cần phối hợp với nhau để công việc tiến triển suôn sẻ."},
+  2: {ans:1, exp:"Nhà thầu phụ (専門工事業者) nhận thầu công việc từ Tổng thầu (ゼネコン - Zenekon). Đây là hệ thống thi công phổ biến ở Nhật Bản."},
+  3: {ans:1, exp:"ゼネコン (Zenekon) là công ty quản lý toàn bộ công trình, còn gọi là Tổng thầu (工事全体をまとめる会社)."},
+  4: {ans:0, exp:"Người giám sát thi công (現場監督 - Genba kantoku) có vai trò giám sát và chỉ huy công trường thi công (工事現場を監督し、指揮をとる)."},
+  5: {ans:1, exp:"Để đạt Cấp độ 2 (レベル2), cần có ít nhất 645 ngày (tương đương 3 năm) làm việc sau khi đăng ký vào hệ thống CCUS."},
+  6: {ans:0, exp:"Thẻ Cấp độ 1 (レベル1) có màu trắng (白 - shiro). Đây là cấp độ dành cho thợ kỹ thuật sơ cấp (初級技能者)."},
+  7: {ans:0, exp:"Chào hỏi (あいさつ) quan trọng vì giúp tạo ra sự đoàn kết (一体感) giữa các công nhân và là cách cơ bản nhất để ngăn ngừa tai nạn tại công trường."},
+  8: {ans:0, exp:"Mục đích chính của buổi tập trung buổi sáng (朝礼 - Chourei) là ngăn ngừa tai nạn tại công trường (建設現場での事故を防ぐこと). Vì vậy còn được gọi là 'tập trung an toàn buổi sáng' (安全朝礼)."},
+  9: {ans:0, exp:"KY là viết tắt của 危険予知 (Kiken Yochi), có nghĩa là 'Dự báo nguy hiểm'. Đây là hoạt động quan trọng để phát hiện và ngăn ngừa các mối nguy hiểm tiềm ẩn."},
+  10: {ans:0, exp:"Tập thể dục theo đài (ラジオ体操) giúp đánh thức cơ thể và tâm trí (体や頭を目覚めさせる), từ đó ngăn ngừa chấn thương (けがの予防) khi làm việc."}
+};
+
+let answered = {};
+let correct = 0;
+let wrong = 0;
+let totalSections = 5; // 1.1 to 1.5
+let completedSections = 0;
+
+// ===== FUNCTIONS =====
+function selectOpt(qNum, optIdx) {
+  if(answered[qNum] !== undefined) return;
+  
+  const opts = document.querySelectorAll(`#q${qNum} .opt`);
+  opts.forEach(opt => opt.classList.remove('selected'));
+  opts[optIdx].classList.add('selected');
+  
+  document.getElementById(`btn${qNum}`).disabled = false;
+  document.getElementById(`btn${qNum}`).dataset.selected = optIdx;
+}
+
+function checkAns(qNum) {
+  const btn = document.getElementById(`btn${qNum}`);
+  const selected = parseInt(btn.dataset.selected);
+  const q = questions[qNum];
+  const opts = document.querySelectorAll(`#q${qNum} .opt`);
+  
+  answered[qNum] = selected;
+  btn.disabled = true;
+  
+  const isCorrect = (selected === q.ans);
+  if(isCorrect) correct++; else wrong++;
+  
+  // Update options
+  opts.forEach((opt, idx) => {
+    opt.classList.remove('selected');
+    if(idx === q.ans) {
+      opt.classList.add('correct');
+      opt.querySelector('.opt-icon').textContent = '✅';
+    } else if(idx === selected && !isCorrect) {
+      opt.classList.add('wrong');
+      opt.querySelector('.opt-icon').textContent = '❌';
+    } else {
+      opt.classList.add('disabled');
+    }
+    opt.onclick = null;
+  });
+  
+  // Update card
+  const card = document.getElementById(`q${qNum}`);
+  card.classList.add('answered');
+  card.classList.add(isCorrect ? 'correct' : 'wrong');
+  
+  // Show explanation
+  const exp = document.getElementById(`exp${qNum}`);
+  const ansKey = String.fromCharCode(65 + q.ans);
+  exp.innerHTML = `
+    <div class="exp-header">
+      <span style="font-size:12px;font-weight:700;color:var(--roma-color)">Đáp án:</span>
+      <span class="exp-correct">${ansKey}</span>
+      <span style="margin-left:4px;font-size:20px">${isCorrect ? '🎉' : '💡'}</span>
+    </div>
+    <div class="exp-body">
+      ${q.exp}
+    </div>
+  `;
+  exp.classList.add('show');
+  
+  checkCompletion();
+}
+
+function checkCompletion() {
+  const total = Object.keys(questions).length;
+  const done = Object.keys(answered).length;
+  
+  if(done === total) {
+    showFinalScore();
+  }
+}
+
+function showFinalScore() {
+  const total = Object.keys(questions).length;
+  const pct = Math.round(correct / total * 100);
+  let msg = '';
+  
+  if(pct >= 90) msg = '🏆 Xuất sắc! Bạn đã nắm vững kiến thức Chương 1!';
+  else if(pct >= 70) msg = '👍 Khá tốt! Ôn lại một chút sẽ hoàn hảo!';
+  else if(pct >= 50) msg = '📚 Cần ôn thêm. Đọc lại lý thuyết nhé!';
+  else msg = '💪 Hãy đọc kỹ lại lý thuyết và làm lại bài tập!';
+  
+  document.getElementById('scoreVal').textContent = correct;
+  document.getElementById('scoreMsg').textContent = msg;
+  document.getElementById('correctVal').textContent = correct;
+  document.getElementById('wrongVal').textContent = wrong;
+  
+  document.getElementById('finalScore').classList.add('show');
+  document.getElementById('finalScore').scrollIntoView({behavior: 'smooth'});
+  
+  updateProgress();
+}
+
+function updateProgress() {
+  completedSections = totalSections;
+  document.getElementById('progDone').textContent = completedSections;
+  document.getElementById('progTotal').textContent = totalSections;
+  document.getElementById('progFill').style.width = '100%';
+}
+
+// ===== INIT =====
+document.getElementById('progTotal').textContent = totalSections;
+</script>
+
+</body>
+</html>
